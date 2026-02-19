@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-13T15:59:51 IST" name="Default suite" finished-at="2026-02-13T15:59:51 IST" duration-ms="68">
+    <groups>
+      <group name="regression">
+        <method signature="FactoryTest.printNameRegression()[pri:2, instance:demo.FactoryTest@37afeb11, instance params:[]]" name="printNameRegression" class="demo.FactoryTest"/>
+        <method signature="FactoryTest.printNameRegression()[pri:2, instance:demo.FactoryTest@515aebb0, instance params:[]]" name="printNameRegression" class="demo.FactoryTest"/>
+        <method signature="FactoryTest.printNameRegression()[pri:2, instance:demo.FactoryTest@52bf72b5, instance params:[]]" name="printNameRegression" class="demo.FactoryTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="FactoryTest.printNameSmoke()[pri:1, instance:demo.FactoryTest@37afeb11, instance params:[]]" name="printNameSmoke" class="demo.FactoryTest"/>
+        <method signature="FactoryTest.printNameSmoke()[pri:1, instance:demo.FactoryTest@515aebb0, instance params:[]]" name="printNameSmoke" class="demo.FactoryTest"/>
+        <method signature="FactoryTest.printNameSmoke()[pri:1, instance:demo.FactoryTest@52bf72b5, instance params:[]]" name="printNameSmoke" class="demo.FactoryTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-02-13T15:59:51 IST" name="Default test" finished-at="2026-02-13T15:59:51 IST" duration-ms="68">
+      <class name="demo.FactoryTest">
+        <test-method signature="printNameSmoke()[pri:1, instance:demo.FactoryTest@37afeb11, instance params:[]]" started-at="2026-02-13T15:59:51 IST" name="printNameSmoke" finished-at="2026-02-13T15:59:51 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printNameSmoke -->
+        <test-method signature="printNameSmoke()[pri:1, instance:demo.FactoryTest@515aebb0, instance params:[]]" started-at="2026-02-13T15:59:51 IST" name="printNameSmoke" finished-at="2026-02-13T15:59:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printNameSmoke -->
+        <test-method signature="printNameSmoke()[pri:1, instance:demo.FactoryTest@52bf72b5, instance params:[]]" started-at="2026-02-13T15:59:51 IST" name="printNameSmoke" finished-at="2026-02-13T15:59:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printNameSmoke -->
+        <test-method signature="printNameRegression()[pri:2, instance:demo.FactoryTest@37afeb11, instance params:[]]" started-at="2026-02-13T15:59:51 IST" name="printNameRegression" finished-at="2026-02-13T15:59:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printNameRegression -->
+        <test-method signature="printNameRegression()[pri:2, instance:demo.FactoryTest@515aebb0, instance params:[]]" started-at="2026-02-13T15:59:51 IST" name="printNameRegression" finished-at="2026-02-13T15:59:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printNameRegression -->
+        <test-method signature="printNameRegression()[pri:2, instance:demo.FactoryTest@52bf72b5, instance params:[]]" started-at="2026-02-13T15:59:51 IST" name="printNameRegression" finished-at="2026-02-13T15:59:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printNameRegression -->
+      </class> <!-- demo.FactoryTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

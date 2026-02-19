@@ -1,0 +1,29 @@
+<suite name="Parameter-DataProvider Suite" parallel="demo"  thread-count="2"> 
+
+ <parameter name="browser" value="chrome"/>
+ <parametr name="env" value="Test"/>
+
+  <test name="Parameter Tests"> 
+
+    <classes> 
+
+      <class name="demo.ParameterTests"/> 
+
+    </classes> 
+
+  </test> 
+<test name="DataProvider Tests"> 
+
+    <classes> 
+
+      <class name="demo.DataproviderDemo"/> 
+
+    </classes> 
+
+  </test> 
+ 
+
+
+ 
+
+</suite> 
